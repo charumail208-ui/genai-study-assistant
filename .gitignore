@@ -1,0 +1,27 @@
+# API keys and secrets
+.env
+.env.*
+
+!.env.example
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Uploaded documents
+data/uploads/*
+!data/uploads/.gitkeep
+
+# Generated files
+*.log
+.DS_Store
+
+# Python test cache
+.pytest_cache/
