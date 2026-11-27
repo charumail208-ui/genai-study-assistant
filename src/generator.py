@@ -58,7 +58,7 @@ ANSWER:
         response = client.interactions.create(
             model=GEMINI_MODEL,
             input=prompt,
-            timeout=120
+            timeout=300
         )
 
         print("Gemini response received!", flush=True)
