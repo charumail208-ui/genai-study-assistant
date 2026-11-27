@@ -1,12 +1,11 @@
 # 📚 GenAI Study Assistant
 
-An AI-powered PDF Study Assistant built using Python, Streamlit, and Google Gemini. It uses Retrieval-Augmented Generation (RAG) to help students understand study materials, get answers from PDFs, generate summaries, and create MCQ quizzes.
+An AI-powered PDF Study Assistant built using Python, Streamlit, and Google Gemini. It uses Retrieval-Augmented Generation (RAG) to help students interact with their study materials, get answers from PDFs, and generate MCQ quizzes.
 
 ## ✨ Features
 
 - **PDF Upload:** Upload study materials in PDF format.
 - **Ask Your PDF:** Ask questions and receive AI-generated answers based on the uploaded document.
-- **PDF Summarization:** Generate summaries of uploaded study materials.
 - **MCQ Generation:** Automatically generate multiple-choice questions from PDF content.
 - **RAG Pipeline:** Uses text chunking, embeddings, and semantic retrieval to find relevant information.
 - **Gemini Integration:** Uses Google's Gemini models for AI-powered responses.
@@ -58,9 +57,8 @@ cd genai-study-assistant
 python -m venv .venv
 ```
 
-Activate it:
+Activate it on Windows:
 
-**Windows:**
 ```powershell
 .venv\Scripts\activate
 ```
@@ -95,15 +93,15 @@ The application will open in your browser.
 
 1. Upload a PDF document.
 2. Extract text from the PDF.
-3. Split the extracted text into smaller chunks.
+3. Split the extracted text into smaller overlapping chunks.
 4. Generate embeddings for the text chunks.
 5. Retrieve relevant chunks based on the user's question.
 6. Pass the retrieved context to Gemini.
-7. Generate answers, summaries, or MCQ quizzes.
+7. Generate answers or MCQ quizzes using the document content.
 
 ## 🎯 Project Objective
 
-The objective of this project is to make studying easier by using Generative AI and Retrieval-Augmented Generation to help students interact with their study materials more effectively.
+The objective of this project is to make studying easier by using Generative AI and Retrieval-Augmented Generation to help students interact with their study materials through document-based question answering and automatic quiz generation.
 
 ## 👩‍💻 Author
 
